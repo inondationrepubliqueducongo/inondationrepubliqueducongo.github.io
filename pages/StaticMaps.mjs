@@ -73,14 +73,6 @@ export default {
                                 Agrandir
                             </a>
 
-                            <a
-                                :href="'assets/cartes/' + map"
-                                download
-                                class="btn btn-outline-primary m-1"
-                            >
-                                Télécharger
-                            </a>
-
                         </div>
 
                     </div>
