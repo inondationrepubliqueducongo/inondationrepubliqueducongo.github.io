@@ -1,33 +1,54 @@
+const mapsByTerritory = {
+    brazzaville: [
+        "Image1.png",
+        "Image2.png",
+        "Image3.png",
+        "Image6.png",
+        "Image7.png",
+        "Image8.png",
+        "Image9.png",
+        "Image10.png",
+        "Image11.png",
+        "Image12.png",
+        "Image13.png",
+        "Image16.png",
+        "Image17.png",
+        "Image18.png",
+        "Image19.png",
+        "50.png",
+        "51.png"
+    ],
+
+    congo: [
+        "22_FR.webp",
+        "33_FR.webp",
+        "44_FR.webp",
+        "55_FR.webp",
+        "66_FR.webp",
+        "111_FR.webp"
+    ]
+};
+
 export default {
     name: 'StaticMaps',
 
-    data() {
-        return {
-            maps: [
-                "111_FR.webp",
-                "22_FR.webp",
-                "33_FR.webp",
-                "44_FR.webp",
-                "55_FR.webp",
-                "66_FR.webp",
-                "Image1.png",
-                "Image2.png",
-                "Image3.png",
-                "Image6.png",
-                "Image7.png",
-                "Image8.png",
-                "Image9.png",
-                "Image10.png",
-                "Image11.png",
-                "Image12.png",
-                "Image13.png",
-                "Image16.png",
-                "Image17.png",
-                "Image18.png",
-                "Image19.png",
-                "50.png",
-                "51.png"
-            ]
+    props: {
+        territory: {
+            type: String,
+            default: "brazzaville"
+        }
+    },
+
+    computed: {
+        maps() {
+            return mapsByTerritory[this.territory.toLowerCase()]
+                || mapsByTerritory.brazzaville;
+        },
+
+        title() {
+            return this.territory.toLowerCase() === "congo"
+                ? "Cartes thématiques de la République du Congo"
+                : "Cartes thématiques de Brazzaville";
         }
     },
 
@@ -35,7 +56,7 @@ export default {
         <div class="container-fluid py-4">
 
             <h2 class="text-center mb-4">
-                Cartes thématiques de la République du Congo
+                {{ title }}
             </h2>
 
             <div class="row g-4">
