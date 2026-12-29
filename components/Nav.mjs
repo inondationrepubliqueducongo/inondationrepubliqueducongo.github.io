@@ -40,6 +40,39 @@ export default {
 
             <li class="nav-item dropdown">
 
+              <button class="nav-link dropdown-toggle"
+                      :class="{active: $route.name === 'Maps'}"
+                      type="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false">
+                Cartes
+              </button>
+
+              <ul class="dropdown-menu"
+                  onclick="this.classList.remove('show')">
+
+                <li>
+                  <RouterLink class="dropdown-item"
+                              exactActiveClass="active"
+                              :to="{name:'Maps', params:{territory:'brazzaville'}}">
+                    Brazzaville
+                  </RouterLink>
+                </li>
+
+                <li>
+                  <RouterLink class="dropdown-item"
+                              exactActiveClass="active"
+                              :to="{name:'Maps', params:{territory:'congo'}}">
+                    Congo
+                  </RouterLink>
+                </li>
+
+              </ul>
+
+            </li>
+
+            <li class="nav-item dropdown">
+
               <RouterLink class="nav-link dropdown-toggle"
                           activeClass="active"
                           :to="{name:'MapFlood'}"
@@ -64,39 +97,6 @@ export default {
                   <RouterLink class="dropdown-item"
                               exactActiveClass="active"
                               :to="{name:'MapFlood', params:{territory:'congo'}}">
-                    Congo
-                  </RouterLink>
-                </li>
-
-              </ul>
-
-            </li>
-
-            <li class="nav-item dropdown">
-
-              <button class="nav-link dropdown-toggle"
-                      :class="{active: $route.name === 'Maps'}"
-                      type="button"
-                      data-bs-toggle="dropdown"
-                      aria-expanded="false">
-                Cartes
-              </button>
-
-              <ul class="dropdown-menu"
-                  onclick="this.classList.remove('show')">
-
-                <li>
-                  <RouterLink class="dropdown-item"
-                              exactActiveClass="active"
-                              :to="{name:'Maps', params:{territory:'brazzaville'}}">
-                    Brazzaville
-                  </RouterLink>
-                </li>
-
-                <li>
-                  <RouterLink class="dropdown-item"
-                              exactActiveClass="active"
-                              :to="{name:'Maps', params:{territory:'congo'}}">
                     Congo
                   </RouterLink>
                 </li>
