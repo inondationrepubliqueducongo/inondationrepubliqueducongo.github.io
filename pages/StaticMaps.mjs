@@ -4,6 +4,12 @@ export default {
     data() {
         return {
             maps: [
+                "111_FR.webp",
+                "22_FR.webp",
+                "33_FR.webp",
+                "44_FR.webp",
+                "55_FR.webp",
+                "66_FR.webp",
                 "Image1.png",
                 "Image2.png",
                 "Image3.png",
