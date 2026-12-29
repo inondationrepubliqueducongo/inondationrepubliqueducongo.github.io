@@ -55,16 +55,16 @@ export default {
                 <li>
                   <RouterLink class="dropdown-item"
                               exactActiveClass="active"
-                              :to="{name:'MapFlood', params:{territory:'congo'}}">
-                    Congo
+                              :to="{name:'MapFlood', params:{territory:'brazzaville'}}">
+                    Brazzaville
                   </RouterLink>
                 </li>
 
                 <li>
                   <RouterLink class="dropdown-item"
                               exactActiveClass="active"
-                              :to="{name:'MapFlood', params:{territory:'brazzaville'}}">
-                    Brazzaville
+                              :to="{name:'MapFlood', params:{territory:'congo'}}">
+                    Congo
                   </RouterLink>
                 </li>
 
