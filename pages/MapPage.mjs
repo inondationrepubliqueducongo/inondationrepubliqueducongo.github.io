@@ -1,4 +1,4 @@
-﻿import {computed} from 'vue';
+import {computed} from 'vue';
 import NextGisMap from '../components/NextGisMap.mjs';
 
 const mapParams = {
@@ -9,7 +9,7 @@ const mapParams = {
         lat: -0.663,
         angle: 0,
         zoom: 6,
-        styles: 165,
+        styles: 171,
     },
     brazzaville: {
         user: "patrick1mab",
@@ -18,16 +18,17 @@ const mapParams = {
         lat: -4.239,
         angle: 0,
         zoom: 12,
-        styles: 163,
+        styles: 167,
     }
 };
+
 const headers = {
-    congo: "Congo inondation",
-    brazzaville: "Brazzaville inondation",
+    congo: "Risque d’inondation au Congo",
+    brazzaville: "Risque d’inondation à Brazzaville",
 };
 
 export default {
-    name: 'MapPage', // необходимо для ссылки на самого себя
+    name: 'MapPage',
     components: {
         NextGisMap
     },
